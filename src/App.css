@@ -1,0 +1,63 @@
+
+main {
+  max-width: 590px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 26px;
+  color: #111;
+}
+
+.calculator {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.calculator label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 16px;
+  color: #111;
+}
+
+.calculator input,
+.calculator select {
+  width: 100%;
+  padding: 13px;
+  font-size: 18px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  background: white;
+  color: #111;
+}
+
+.calculator button {
+  width: 100%;
+  padding: 13px;
+  font-size: 18px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  background: #eee;
+  color: #111;
+  cursor: pointer;
+}
+
+.calculator button:hover {
+  background: #ddd;
+}
+
+[role="status"] {
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.error {
+  color: #c00000;
+}
